@@ -1,0 +1,1 @@
+## Enjoy using MediaView, and don’t hesitate to reach out for questions and feedback!
