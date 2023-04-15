@@ -1,5 +1,5 @@
 # Welcome to the MediaView wiki!
-
+This is the official wiki page for MediaView. It is made up of 2 sections. Scroll down for Section 1, and enjoy using MediaView!
 # Section 1: Basic Use
 To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, under the name “MediaView” followed by the version number. For example, 1.1.0 will be listed as “MediaView (1) (1) (0).” To use all of MediaView’s features, download any common audio or video file. Upload the file(s) or all of the files in a directory using the buttons at the top. Clear the file list with the “Clear Files” button, also at the top. Once the files are uploaded, you may use the features, which are both described in the HTML file and listed in Section 2. Section 2 also includes keyboard shortcuts which are listed in parentheses.
 
