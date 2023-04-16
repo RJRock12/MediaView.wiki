@@ -1,19 +1,22 @@
 # Welcome to the MediaView wiki!
 This is the official wiki page for MediaView. It is made up of 2 sections. Scroll down for Section 1, and enjoy using MediaView!
+
 # Section 1: Basic Use
-To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, under the name “MediaView” followed by the version number. For example, 1.1.0 will be listed as “MediaView (1) (1) (0).” To use all of MediaView’s features, download any common audio or video file. Upload the file(s) or all of the files in a directory using the buttons at the top. Clear the file list with the “Clear Files” button, also at the top. Once the files are uploaded, you may use the features, which are both described in the HTML file and listed in Section 2. Section 2 also includes keyboard shortcuts which are listed in parentheses.
+To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, under the name “MediaView” followed by the version number. For example, 1.1.0 will be listed as “MediaView (1) (1) (0).” To use MediaView, download any audio or video file(s) with a common file type like .mp3 and .mp4 (among others.) If you already have audio or video files you want to use MediaView with, continue on. Upload the file(s) using the buttons at the top. “Upload File(s)” allows you to select specific files from the same directory. “Upload Folder” allows you to select a folder and upload all of its contents. You may need to accept a confirmation message, depending on your browser. Clear the file list with the “Clear Files” button, also at the top. Once the files are uploaded, you may use the features, which are both described in the HTML file and listed in Section 2. Section 2 also includes keyboard shortcuts which are listed in parentheses.
 
 # Section 2: Features
 
-- **Autoplay** cannot be turned off unless the override is used and is on by default.
+- **The file list**, found below the controls, displays all uploaded files. A file name can be clicked to skip directly to that file.
 
-- **Play/Pause** (spacebar, denoted by the play/pause icon) should require no explanation.
+- **Autoplay** makes it so that the next file in the file list is automatically played after the current file is done. It cannot be turned off unless the override is used. Autoplay is on by default.
 
-- **Skip Forward and Skip Back** (left or right arrow) are the two large arrow buttons next to the Play/Pause icon. They skip forward or backward to a file adjacent to the current file (or a random file, if Shuffle is on.)
-
-- **Seek Forward and Seek Back** (alt+left arrow or alt+right arrow) skip forward or backward 15 seconds in the current file.
+- **Play/Pause** (spacebar, denoted by the play/pause icon) plays and pauses the current file.
 
 - **Shuffle** (alt+s) randomizes the order of files played after the current file.
+
+- **Skip Forward and Skip Back** (right or left arrow) are the two large arrow buttons next to the Play/Pause icon. They skip forward or backward to a file adjacent to the current file (or a random file, if Shuffle is on.)
+
+- **Seek Forward and Seek Back** (alt+right arrow or alt+left arrow) skip forward or backward 15 seconds in the current file.
 
 - **Set Speed**, which should be pressed after a number is entered in the adjacent text field, sets the speed multiplier of the current file.
 
