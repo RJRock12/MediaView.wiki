@@ -43,3 +43,5 @@ To use MediaView, first download and execute the latest version as an HTML file.
 - **The translate checkbox** labeled as “Translate (Powered By Google)” will show a drop-down menu which can be used to activate the Google Translate API and translate the entire page.
 
 - **The Visuals Toggle button** (alt+v) can be used to toggle visual effects, such as showing video (in the case of video files) and tags (in the case of .mp3 files specifically.)
+
+- **The volume slider** (alt+up arrow or alt+down arrow) can be used to adjust the volume of only MediaView, rather than adjusting your device’s universal volume output.
