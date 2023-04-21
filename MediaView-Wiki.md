@@ -2,7 +2,17 @@
 This is the official wiki page for MediaView. It is made up of 2 sections. Scroll down for Section 1, and enjoy using MediaView!
 
 # Section 1: Basic Use
-To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, in the file directory [**MediaView/Version/Current**](https://github.com/RJRock12/MediaView/tree/main/Version/Current) under the name “MediaView” followed by the version number. For example, 1.1.0 will be listed as “MediaView (1) (1) (0).” To use MediaView, download any audio or video file(s) with a common file type like .mp3 and .mp4 (among others.) If you already have audio or video files you want to use MediaView with, continue on. Upload the file(s) using the buttons at the top. “Upload File(s)” allows you to select specific files from the same directory. “Upload Folder” allows you to select a folder and upload all of its contents. You may need to accept a confirmation message, depending on your browser. Clear the file list with the “Clear Files” button, also at the top. Once the files are uploaded, you may use the features, which are both described in the HTML file and listed in Section 2. Section 2 also includes keyboard shortcuts which are listed in parentheses.
+To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, in the file directory [**MediaView/All Versions/Current**](https://github.com/RJRock12/MediaView/tree/main/All%20Versions/Current) under the name “MediaView” followed by the version number (V1.1.0 will be listed as “MediaView (1) (1) (0)”). 
+
+MediaView is a media player designed to be used with video(s) and audio with a common file types like .mp3 and .mp4 (among others). 
+If one of your file types aren't supported, contact us using the "issues" tab.
+
+Upload the file(s) using the buttons at the top (all uploading is done client side). 
+- “Upload File(s)” allows you to select specific files from the same directory. 
+- “Upload Folder” allows you to select a folder and upload all of its contents. You may need to accept a confirmation message, depending on your browser. 
+- “Clear Files” clears all the files currently uploaded, also at the top. 
+
+Once the files are uploaded, you may use the features, which are in the next section below (keyboard shortcuts listed).
 
 # Section 2: Features
 
@@ -24,7 +34,7 @@ To use MediaView, first download and execute the latest version as an HTML file.
 
 - **The search bar** (alt+/) can be used to search for songs.
 
-- **Pin/Unpin**, which appears next to each song, can be used to add songs to the “pin list” and make them autoplay while songs not in the list are not. This “autoplay override” can be toggled using the “**Play only pinned**” checkbox at the top. (alt+p)
+- **Pin/Unpin**, which appears next to each song, can be used to add songs to the “pin list” and make them autoplay, while songs not in the pin list are not played. This “autoplay override” can be toggled using the “**Play only pinned**” checkbox at the top. (alt+p)
 
 - **Pin/Unpin All Searched** pins/unpins every song that appears in search results.
 
@@ -41,7 +51,12 @@ To use MediaView, first download and execute the latest version as an HTML file.
 - **The timer** (alt+t) labeled as “Check to stop in _ seconds” will automatically stop playback after an entered number of seconds. Using the keyboard shortcut will make the cursor jump to the text field and the enter key will confirm the input.
 
 - **The translate checkbox** labeled as “Translate (Powered By Google)” will show a drop-down menu which can be used to activate the Google Translate API and translate the entire page.
+!!! Google Translate API may be down in your area.
 
-- **The Visuals Toggle button** (alt+v) can be used to toggle visual effects, such as showing video (in the case of video files) and tags (in the case of .mp3 files specifically.)
+- **The Visuals Toggle button** (alt+v) can be used to toggle visual effects, such as showing video (in the case of video files) and tags (such as an image, author of the song or album cover art, in the case of .mp3 files specifically.)
 
 - **The volume slider** (alt+up arrow or alt+down arrow) can be used to adjust the volume of only MediaView, rather than adjusting your device’s universal volume output.
+
+- **Scroll to Current Song** (alt+down) scrolls the page to the current song in the song list.
+
+- **Scroll to Top** (alt+up) scrolls to the top of the page for convivence.
