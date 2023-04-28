@@ -64,3 +64,5 @@ Once the files are uploaded, you may use the features, which are in the next sec
 - **Scroll to Current Song** (down arrow) automatically scrolls to the current song in the song list.
 
 - **Scroll to Top** (up arrow) scrolls to the top of the page for convenience.
+
+- **Open Miniplayer** opens a miniplayer window with basic functionality. This window is always on top.
