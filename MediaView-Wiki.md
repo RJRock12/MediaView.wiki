@@ -57,7 +57,7 @@ Once the files are uploaded, you may use the features, which are in the next sec
 
 **Note: Google Translate API may be down in your area.**
 
-- **The Visuals Toggle button** (alt+v) can be used to toggle visual effects, such as showing video (in the case of video files) and tags (such as an image, author of the song or album cover art, in the case of .mp3 files specifically.)
+- **The Visuals Toggle button** (alt+v) can be used to toggle visual effects, such as showing video (in the case of video files) and tags (such as an image, author of the song or album cover art, in the case of .mp3 files specifically.) Audio visualization is included for both video and audio files and is always on when either of the above is on.
 
 - **The volume slider** (alt+up arrow or alt+down arrow) can be used to adjust the volume of only MediaView, rather than adjusting your device’s universal volume output.
 
