@@ -47,7 +47,7 @@ Once the files are uploaded, you may use the features, which are in the next sec
 
 - **Import Pinned**, which should be pressed after the list from Export Pinned is pasted into the search box, pins every song that was pinned at the time the list was created. Use right click to paste, as ctrl+v will be disabled. If multiple files were uploaded to create the pin list, the same files must be uploaded in the same order.
 
-- **The loop checkbox** (alt+l) labeled as “Check to loop, not checked autoplay” will enable loop mode and loop the current file. Autoplay will be disabled while this is checked.
+- **The loop checkbox** (alt+l) labeled as “Check to loop and not autoplay” will enable loop mode and loop the current file. Autoplay will be disabled while this is checked.
 
 - **The autoplay/loop override** (alt+spacebar) labeled as “Check to stop loop/autoplay” will disable loop mode and autoplay when checked.
 
