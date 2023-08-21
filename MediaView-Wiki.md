@@ -68,3 +68,5 @@ Once the files are uploaded, you may use the features, which are in the next sec
 - **Open Miniplayer** opens a miniplayer window with basic functionality. This window is always on top.
 
 - **Use mp3 Image as Favicon** changes the page’s favicon to the mp3 file’s image, if available.
+
+- **Don’t show file name as page title** prevents the current file’s name from being used as the page title.
