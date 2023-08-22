@@ -2,7 +2,7 @@
 This is the official wiki page for MediaView. It is made up of 2 sections. Scroll down for Section 1, and enjoy using MediaView!
 
 # Section 1: Basic Use
-To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, in the file directory [**MediaView/All Versions/Current**](https://github.com/RJRock12/MediaView/tree/main/All%20Versions/Current) under the name “MediaView” followed by the version number (V1.1.0 will be listed as “MediaView (1) (1) (0)”). 
+To use MediaView, first download and execute the latest version as an HTML file. This file can be found under the main branch of this repository, in the file directory [**MediaView/All Versions/Current**](https://github.com/RJRock12/MediaView/tree/main/All%20Versions/Current) under the name “MediaView” followed by the version number (V1.1.0 would be listed as “MediaView (1) (1) (0).html”). 
 
 MediaView is a media player designed to be used with video and audio file(s) with common file types like .mp3 and .mp4 (among others). 
 If one of your file types isn’t supported, contact us using the "Issues" tab.
