@@ -43,9 +43,9 @@ Once the files are uploaded, you may use the features, which are in the next sec
 
 - **Unpin All** (alt+u) **and Pin All** (alt+a) add or remove all songs to/from the pin list.
 
-- **Export Pinned** copies a pre-formatted list of every pinned song to your clipboard. Do not change the format of the list.
+- **Export Pinned** WILL BE DEPRACATED. SEE PINLIST DROPDOWN BELOW. copies a pre-formatted list of every pinned song to your clipboard. Do not change the format of the list.
 
-- **Import Pinned**, which should be pressed after the list from Export Pinned is pasted into the search box, pins every song that was pinned at the time the list was created. Use right click to paste, as ctrl+v will be disabled. If multiple files were uploaded to create the pin list, the same files must be uploaded in the same order.
+- **Import Pinned**, WILL BE DEPRACATED. SEE PINLIST DROPDOWN BELOW. which should be pressed after the list from Export Pinned is pasted into the search box, pins every song that was pinned at the time the list was created. Use right click to paste, as ctrl+v will be disabled. If multiple files were uploaded to create the pin list, the same files must be uploaded in the same order.
 
 - **The loop checkbox** (alt+l) labeled as “Check to loop and not autoplay” will enable loop mode and loop the current file. Autoplay will be disabled while this is checked.
 
@@ -70,3 +70,7 @@ Once the files are uploaded, you may use the features, which are in the next sec
 - **Use mp3 Image as Favicon** changes the page’s favicon to the mp3 file’s image, if available.
 
 - **Don’t show file name as page title** prevents the current file’s name from being used as the page title.
+
+- **Pinlist Dropdown** Select and create pinlists from here. If you choose a pinlist, any pinlist actions will be saved to that pinlist.
+
+- **Delete Current Pinlist** Deletes the current pinlist.
